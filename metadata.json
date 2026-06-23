@@ -1,0 +1,6 @@
+{
+  "name": "RitNavify",
+  "description": "Campus navigation and search for labs, classrooms, off-line maps, and events for RIT Islampur.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
